@@ -1,0 +1,18 @@
+# Backend
+Float.API/bin/
+Float.API/obj/
+Float.API/appsettings.json
+
+# Frontend
+
+float-ui/node_modules/
+float-ui/dist/
+float-ui/.env/
+float-ui/.env.local/
+
+# VS Code
+
+.vscode/
+.vs/
+*.swp
+*.swo

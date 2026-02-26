@@ -1,0 +1,6 @@
+@Float.API_HostAddress = http://localhost:5269
+
+GET {{Float.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
